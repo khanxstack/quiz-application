@@ -1,0 +1,6 @@
+{
+  "name": "JavaScript Fundamentals Quiz",
+  "description": "Interactive JavaScript fundamentals quiz covering DOM selection, event handling, DOM manipulation, array methods, and scope.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
